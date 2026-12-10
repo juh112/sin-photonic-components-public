@@ -68,7 +68,7 @@ Facet preparation trials on photonic chips with approximately 4 µm PECVD SiO2 c
 
 Dies from the patterned wafer (about 2 µm PECVD SiO2 cladding) were lapped with progressively finer diamond films under a protective resist cap, then the resist was removed. The resist covers the edge only through the first film and then pulls back by tens of µm (b). After resist removal the facet line is straight: the share of the edge dipping inward by more than 2 µm falls from 37 % at the first step to below 1 %, and at 50x the facet stays within about 0.1 µm of a straight line for 95 % of its length (c). The waveguide tips keep a constant width over the whole polish gauge, so differences in removal between facets do not change the tip geometry.
 
-**Status:** The facet edge is inspected in top view only. Facet-face imaging and guided transmission through the polished dies are the next measurements.
+The facet edge is inspected in top view.
 
 [View full experimental setup, analysis, and next steps](experiments/edge-coupling/README.md)
 
@@ -145,7 +145,7 @@ This repository is a living engineering record, not a fixed device specification
 | **PIC component design** | Mode and transition simulations with documented model boundaries | New component variants, convergence studies, and design comparisons |
 | **Fabrication & process control** | Patterned structures, oxide-window processing, and microscopy | Additional fabrication runs, cross-section inspection, and process comparisons |
 | **Metrology & analysis** | SEM, AFM, reflectometry, and profilometry results | Repeated measurements, uncertainty analysis, and improved analysis scripts |
-| **Optical interfaces & testing** | Preliminary 532 nm facet/alignment observations; image analysis of facet polishing on the patterned wafer | Facet-face imaging, reference-waveguide tests, alignment scans, and verified transmission measurements |
+| **Optical interfaces & testing** | Preliminary 532 nm facet/alignment observations; image analysis of facet polishing on the patterned wafer | Reference-waveguide tests, alignment scans, and verified transmission measurements |
 
 **Evidence convention:** *Simulated* refers to model predictions; *fabricated/observed* refers to physical structures or instrument observations; *validated* is reserved for measurements with appropriate controls. Planned work is not presented as a result.
 

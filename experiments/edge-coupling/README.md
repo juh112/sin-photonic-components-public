@@ -46,13 +46,13 @@ Dies from the patterned wafer, with about 2 µm PECVD SiO2 cladding, were lapped
 | Resist removed, 50x | 0.02 µm | 0.10 µm | 0 % |
 
 - The resist covers the edge only through the first film, then pulls back by tens of µm. The fine films therefore act on an unprotected top edge, yet the final facet line is straight.
-- No image exists before the first film, so the true starting point (as diced) is worse than the first column. The resist outline also adds to the measured dips while the resist is on.
+- No image exists before the first film, so the starting point (as diced) is worse than the first column. The resist outline also adds to the measured dips while the resist is on.
 - The waveguide tips keep a constant width over the whole polish gauge, so differences in removal between facets do not change the tip geometry.
 - Image scale was set from the polish-gauge pitch; the microscope file metadata gave a scale off by a factor of two.
 
 ## 4. Next Experiments
 
-1. Image the facet face directly, and image the facet right after dicing before any resist, at the same places and objectives.
+1. Inspect polished facet geometry and damage using optical microscopy and, where available, SEM.
 2. Repeat fiber alignment while measuring background-subtracted output optical power.
 3. Compare output signals with laser OFF/ON controls and alignment-position sweeps.
 4. Use reference waveguides to investigate insertion loss and distinguish possible coupling limitations from waveguide-related losses.
