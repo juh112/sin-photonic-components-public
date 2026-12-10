@@ -63,5 +63,10 @@
     "figure": "figures/patterned-reflectometry.png",
     "sha256": "9796e2fbed0a84c0d81925bf9581c7ae7136ee56fd5691a973011da8bbf0196b",
     "kind": "selected author-provided research figure"
+  },
+  {
+    "figure": "figures/facet-polishing-steps.png",
+    "sha256": "3e4da6e18221376f1d9f7951d936c651fa8587b8c540e8d26684293ffc3b9824",
+    "kind": "selected author-provided research figure"
   }
 ]
