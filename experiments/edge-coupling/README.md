@@ -1,86 +1,49 @@
+# 532 nm Fiber-to-Chip Edge Coupling and Facet Preparation: Setup and Measured Values
 
-# 532 nm Fiber-to-Chip Edge-Coupling and Facet Preparation
-
-## Objective
-
-Investigate preliminary 532 nm fiber-to-chip alignment and identify practical limitations associated with optical facet preparation of SiN photonic test chips.
+Images for this experiment are shown in section 3 of the [main README](../../README.md#3-fiber-to-chip-edge-coupling-and-facet-preparation). This page adds the setup and the numbers behind them.
 
 ## Experimental Configuration
 
 - **Wavelength:** 532 nm
 - **Input:** Conical lensed single-mode fiber, approximately 3–4 µm beam diameter
 - **Output collection configurations:** Conical lensed single-mode fiber (approximately 3–4 µm beam diameter) and multimode fiber (200 µm core, NA = 0.39)
-- **Cladding:** Approximately 4 µm PECVD SiO2
+- **Cladding:** Approximately 4 µm PECVD SiO2 (alignment trials and first polishing trials), about 2 µm PECVD SiO2 (patterned wafer)
 
-## 1. Preliminary Edge-Coupling Observations
+## 1. 532 nm Alignment
 
-Microscope images were collected with the 532 nm laser OFF and ON at the input and output facets.
+- Microscope images were taken with the laser OFF and ON at the input and output facets.
+- Green light near the input fiber–chip interface shows light reaching the facet region. It does not by itself show coupling into a guided mode.
+- No clear laser-dependent signal was seen at the output facet in these images.
 
-Localized green light was visible near the input fiber–chip interface when the laser was ON. This observation indicates light delivery to the facet region, but does not independently establish coupling into a guided waveguide mode.
+## 2. First Polishing Trials (about 4 µm cladding)
 
-No clear laser-dependent optical signal was identified at the output facet in the available microscope images.
+- Edge chipping appeared during polishing, and further fracture after ultrasonic cleaning.
+- The images do not show whether the fracture started in the oxide cladding, at an interface or in the substrate.
 
-**Current status:** End-to-end guided transmission and coupling efficiency have not yet been verified.
+## 3. Facet Polishing on the Patterned Wafer (about 2 µm cladding)
 
-## 2. Facet Preparation and Damage Observations
+Dies were lapped with progressively finer diamond films under a resist cap, which was removed afterwards. Each step was imaged in top view at the facet, three places per step.
 
-Facet polishing trials were performed on photonic chips with approximately 4 µm PECVD SiO2 cladding.
-
-Edge chipping was observed during polishing, and further fracture or damage was observed following ultrasonic cleaning.
-
-The images document visible damage, but do not conclusively identify whether fracture originated in the oxide cladding, at an interface, or in the underlying substrate.
-
-## 3. Facet Polishing on the Patterned Wafer
-
-Dies from the patterned wafer, with about 2 µm PECVD SiO2 cladding, were lapped with progressively finer diamond films. A resist cap protected the top surface and was removed afterwards. Each step was imaged in top view at the facet, three places per step.
-
-![Facet of a patterned-wafer die through each polishing step](../../figures/facet-polishing-steps.png)
-
-**a**, one representative place per step (cyan dashed line: fitted facet, magenta line: resist outline). **b**, width of the strip at the facet edge that the resist no longer covers; lower is better protected. **c**, inward dip of the facet edge from its straight fit, from the first step to the end; hatched boxes still have resist on the edge, and the numbers on top are the share of image rows dipping more than 2 µm.
-
-| Facet edge, inward dip | Median | 95th percentile | Rows over 2 µm |
+| Facet edge, inward dip from a straight fit | Median | 95th percentile | Rows over 2 µm |
 |---|---|---|---|
 | First film, resist on | 0.99 µm | 9.6 µm | 37 % |
 | Finest film, resist on | 0.52 µm | 11.9 µm | 30 % |
 | Resist removed, 10x | 0.14 µm | 1.3 µm | 0.7 % |
 | Resist removed, 50x | 0.02 µm | 0.10 µm | 0 % |
 
-- The resist covers the edge only through the first film, then pulls back by tens of µm. The fine films therefore act on an unprotected top edge, yet the final facet line is straight.
-- No image exists before the first film, so the starting point (as diced) is worse than the first column. The resist outline also adds to the measured dips while the resist is on.
+| Unprotected strip at the facet edge (resist pull-back) | 5th / median / 95th percentile |
+|---|---|
+| First film | 0 / 1.1 / 18.5 µm |
+| Second film | 0 / 3.9 / 39 µm |
+| Third film | 9.3 / 17.3 / 31.8 µm |
+| Finest film | 0 / 9.6 / 36.3 µm |
+
+- The resist covers the edge only through the first film, then pulls back by tens of µm. The fine films act on an unprotected top edge, yet the final facet line is straight.
+- No image exists before the first film, so the as-diced edge is worse than the first row. The resist outline adds to the measured dips while the resist is on.
 - The waveguide tips keep a constant width over the whole polish gauge, so differences in removal between facets do not change the tip geometry.
 - Image scale was set from the polish-gauge pitch; the microscope file metadata gave a scale off by a factor of two.
-
-## 4. Next Experiments
-
-1. Inspect polished facet geometry and damage using optical microscopy and, where available, SEM.
-2. Repeat fiber alignment while measuring background-subtracted output optical power.
-3. Compare output signals with laser OFF/ON controls and alignment-position sweeps.
-4. Use reference waveguides to investigate insertion loss and distinguish possible coupling limitations from waveguide-related losses.
-5. Assess whether polishing and cleaning procedures require modification.
+- The facet edge is measured in top view.
 
 ## Measurement Status
 
-This is a preliminary alignment and fabrication case study. No validated waveguide transmission, insertion loss, or coupling-efficiency value is claimed.
-
-
-## Experimental Images
-
-### Fiber-to-Chip Alignment — 532 nm
-
-| Input: Laser OFF | Input: Laser ON |
-|---|---|
-| ![Input OFF](images/input_off.jpg) | ![Input ON](images/input_on.jpg) |
-
-| Output: Laser OFF | Output: Laser ON |
-|---|---|
-| ![Output OFF](images/output_off.jpg) | ![Output ON](images/output_on.jpg) |
-
-Localized green light was observed near the input facet with the laser ON. Guided transmission through the waveguide has not yet been confirmed.
-
-### Facet Preparation and Damage
-
-| Facet edge chipping | Damage after ultrasonic cleaning |
-|---|---|
-| ![Facet chipping](images/facet_chipping.png) | ![Post-cleaning damage](images/cladding_fracture.png) |
-
-The images document polishing-related edge damage and subsequent fracture observations on chips with approximately 4 µm PECVD SiO2 cladding. The precise failure mechanism remains under investigation.
+This is an alignment and fabrication case study. No validated waveguide transmission, insertion loss or coupling-efficiency value is claimed.
