@@ -70,7 +70,7 @@ Dies from the patterned wafer (about 2 µm PECVD SiO2 cladding) were lapped with
 
 The facet edge is inspected in top view.
 
-[View full experimental setup, analysis, and next steps](experiments/edge-coupling/README.md)
+[Experimental setup and measured values](experiments/edge-coupling/README.md)
 
 
 ## 4. Fabricated Structures and SEM Inspection
