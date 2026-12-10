@@ -44,6 +44,18 @@ Dies were lapped with progressively finer diamond films under a resist cap, whic
 - Image scale was set from the polish-gauge pitch; the microscope file metadata gave a scale off by a factor of two.
 - The facet edge is measured in top view.
 
+### Microscope images
+
+![Top view at the facet after each film, three places per film](images/polishing_steps_grid.png)
+
+Rows from top to bottom: after the first, second, third and finest film. Three places along the facet per film. The wavy boundary that grows in the later rows is the edge of the resist cap, not cladding damage.
+
+![After resist removal, 10x, three places](images/after_resist_removal_10x.png)
+
+![After resist removal, 50x, three places at the facet edge](images/after_resist_removal_50x.png)
+
+After resist removal the facet line is straight at 10x and 50x. Small points within a few µm of the edge, each below about 2 µm, are small chips or residue.
+
 ## Measurement Status
 
 This is an alignment and fabrication case study. No validated waveguide transmission, insertion loss or coupling-efficiency value is claimed.
