@@ -30,9 +30,29 @@ Edge chipping was observed during polishing, and further fracture or damage was 
 
 The images document visible damage, but do not conclusively identify whether fracture originated in the oxide cladding, at an interface, or in the underlying substrate.
 
-## 3. Next Experiments
+## 3. Facet Polishing on the Patterned Wafer
 
-1. Inspect polished facet geometry and damage using optical microscopy and, where available, SEM.
+Dies from the patterned wafer, with about 2 µm PECVD SiO2 cladding, were lapped with progressively finer diamond films. A resist cap protected the top surface and was removed afterwards. Each step was imaged in top view at the facet, three places per step.
+
+![Facet of a patterned-wafer die through each polishing step](../../figures/facet-polishing-steps.png)
+
+**a**, one representative place per step (cyan dashed line: fitted facet, magenta line: resist outline). **b**, width of the strip at the facet edge that the resist no longer covers; lower is better protected. **c**, inward dip of the facet edge from its straight fit, from the first step to the end; hatched boxes still have resist on the edge, and the numbers on top are the share of image rows dipping more than 2 µm.
+
+| Facet edge, inward dip | Median | 95th percentile | Rows over 2 µm |
+|---|---|---|---|
+| First film, resist on | 0.99 µm | 9.6 µm | 37 % |
+| Finest film, resist on | 0.52 µm | 11.9 µm | 30 % |
+| Resist removed, 10x | 0.14 µm | 1.3 µm | 0.7 % |
+| Resist removed, 50x | 0.02 µm | 0.10 µm | 0 % |
+
+- The resist covers the edge only through the first film, then pulls back by tens of µm. The fine films therefore act on an unprotected top edge, yet the final facet line is straight.
+- No image exists before the first film, so the true starting point (as diced) is worse than the first column. The resist outline also adds to the measured dips while the resist is on.
+- The waveguide tips keep a constant width over the whole polish gauge, so differences in removal between facets do not change the tip geometry.
+- Image scale was set from the polish-gauge pitch; the microscope file metadata gave a scale off by a factor of two.
+
+## 4. Next Experiments
+
+1. Image the facet face directly, and image the facet right after dicing before any resist, at the same places and objectives.
 2. Repeat fiber alignment while measuring background-subtracted output optical power.
 3. Compare output signals with laser OFF/ON controls and alignment-position sweeps.
 4. Use reference waveguides to investigate insertion loss and distinguish possible coupling limitations from waveguide-related losses.
