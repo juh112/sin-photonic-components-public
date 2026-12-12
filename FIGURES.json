@@ -68,5 +68,15 @@
     "figure": "figures/facet-polishing-steps.png",
     "sha256": "3e4da6e18221376f1d9f7951d936c651fa8587b8c540e8d26684293ffc3b9824",
     "kind": "selected author-provided research figure"
+  },
+  {
+    "figure": "figures/ebpg-stitching-examples.png",
+    "sha256": "c3df708b7a142324c063652d75383c7f51b6ac68bbe0649520e4ceb90b232375",
+    "kind": "selected author-provided research figure"
+  },
+  {
+    "figure": "figures/ebpg-stitching-statistics.png",
+    "sha256": "7758c3a47198bd05ac222ac23b408bd92519a53df2d24b08553b25293fbd6a77",
+    "kind": "selected author-provided research figure"
   }
 ]

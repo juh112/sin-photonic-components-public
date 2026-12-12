@@ -130,6 +130,20 @@ Before etching, reflectometry through the SiN-covered areas measured the PECVD c
 
 The same process opened the windows on every die of the patterned wafer. Depth was 2.00 to 2.05 µm on four dies (mean 2.02 µm). The waveguide core sits near the window center, and on narrow test windows the offset is under 1 µm. Top openings are about 1.3 µm wider per edge than drawn, which matches a sloped sidewall. Sidewall angle by cross-section SEM and optical loss through the windows remain to be measured.
 
+## 7. Electron-Beam Write Inspection: Field Stitching
+
+![Waveguide breaks on bends and rings with the fitted writing-field grid](figures/ebpg-stitching-examples.png)
+
+*Optical micrographs after electron-beam writing and development. White dashed lines are the fitted field grid mapped into each image. Red circles mark breaks. (c) is a zoom of one break in (a). (f) is a die at the top of the wafer where the grid lines cross waveguides without breaks.*
+
+Waveguides on a second patterned wafer were cut on bends, rings and taper tips. Each of 32 optical images on 6 dies was registered to the layout by matching its edges, which gives the wafer position of every break. The 44 breaks were then tested against a grid of writing-field boundaries.
+
+![Break positions and statistics against the fitted field grid](figures/ebpg-stitching-statistics.png)
+
+The breaks fall on a square grid with a pitch of 1000.01 ± 0.16 µm, the size of one writing field. 26 of 44 breaks lie within 15 µm of a grid line, against 6.6 % for random points on the same waveguides (b). Where a grid line crosses a waveguide, 24 of 69 crossings are broken, while lines shifted by half a pitch break at 1 of 42 crossings (c). At a broken boundary the core is missing over about 6 µm (median, IQR 4.3 to 6.9 µm) and the two halves are offset sideways by about 1 µm (median 0.95 µm) (d). The die at the top of the wafer has no broken crossings, while the lower dies break at half or more of theirs. The stitching error therefore depends on position on the wafer.
+
+The breaks are located from 20x and 10x optical images. Sub-micrometre offsets need SEM.
+
 ## What the study changes
 
 Metrology constrains the geometry that should enter optical models. Reference paths, facet inspection and alignment scans are needed to distinguish process variation from interface loss. Complete fiber-to-chip efficiency and integrated sensing operation are not established by these examples.
