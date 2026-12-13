@@ -184,3 +184,7 @@ This repository is a living engineering record, not a fixed device specification
 **Evidence convention:** *Simulated* refers to model predictions; *fabricated/observed* refers to physical structures or instrument observations; *validated* is reserved for measurements with appropriate controls. Planned work is not presented as a result.
 
 Future results should be dated and linked to their supporting figures, scripts, or experiment notes where disclosure is permitted. Unpublished or sponsor-restricted designs, process details, and data remain outside this public repository.
+
+## Copyright and use
+
+© Jun Young Hong. All rights reserved. No license is granted. Copying, reuse, redistribution, publication, and use of any text, figure, image or data in this repository for training, fine-tuning or evaluating AI or machine-learning models are prohibited without prior written permission. Viewing and forking within GitHub, as required by the GitHub Terms of Service, are the only rights given. See [LICENSE](LICENSE).
