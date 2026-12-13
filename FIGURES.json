@@ -78,5 +78,10 @@
     "figure": "figures/ebpg-stitching-statistics.png",
     "sha256": "7758c3a47198bd05ac222ac23b408bd92519a53df2d24b08553b25293fbd6a77",
     "kind": "selected author-provided research figure"
+  },
+  {
+    "figure": "figures/ebpg-stitching-tracing.png",
+    "sha256": "86e80e619353b9334f18c6f01ac2fd360bf26120a69cbc2d2c7ea2b1258fad0a",
+    "kind": "selected author-provided research figure"
   }
 ]
