@@ -142,7 +142,7 @@ Waveguides on a second patterned wafer were cut on bends, rings and taper tips a
 
 ![Where each optical image was taken on the wafer and on each die](figures/ebpg-stitching-coverage.png)
 
-*Top: the wafer with the footprint of every image (blue). Rows: one die each, with the numbered image footprints on the left and the images turned into the die frame on the right. Red circles mark breaks, white dashed lines the fitted field boundaries.*
+*Top: the wafer with the footprint of every image (blue). Below, one block per die: the die with every image footprint (blue) and the image shown (red), then that image turned into the die frame. Red circles mark breaks, white dashed lines the fitted field boundaries.*
 
 ### Tracing the cause
 
