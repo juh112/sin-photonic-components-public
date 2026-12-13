@@ -136,13 +136,25 @@ The same process opened the windows on every die of the patterned wafer. Depth w
 
 *Optical micrographs after electron-beam writing and development. White dashed lines are the fitted field grid mapped into each image. Red circles mark breaks. (c) is a zoom of one break in (a). (f) is a die at the top of the wafer where the grid lines cross waveguides without breaks.*
 
-Waveguides on a second patterned wafer were cut on bends, rings and taper tips. Each of 32 optical images on 6 dies was registered to the layout by matching its edges, which gives the wafer position of every break. The 44 breaks were then tested against a grid of writing-field boundaries.
+Waveguides on a second patterned wafer were cut on bends, rings and taper tips after writing and development, while straight sections looked intact. Each of 32 optical images on 6 dies was registered to the layout by matching its edges, which places every one of the 44 breaks on the die and on the wafer.
+
+### Tracing the cause
+
+![Tracing one break from the microscope to the writing field](figures/ebpg-stitching-tracing.png)
+
+*(a) One break in the microscope. (b) The layout at the same place, mapped into the same frame. (c) Breaks on separate S-bends. (d) Grid-line crossings on the lower dies by crossing angle, with 95 % intervals.*
+
+1. **Not the layout data.** At every break the layout is continuous (b). The layout polygons do not overlap, and the breaks do not sit on the cuts used to split the layout data.
+2. **Not random resist failure.** Resist collapse or incomplete development would scatter breaks along the waveguides. Instead, breaks on separate waveguides line up on straight lines (c). 26 of 44 breaks lie within 15 µm of such a line, against 6.6 % for random points on the same waveguides.
+3. **Writing-field boundaries.** The lines form a square grid with a pitch of 1000.01 ± 0.16 µm, the size of one writing field. Lines shifted by half a pitch break at 1 of 42 waveguide crossings, against 24 of 69 on the grid.
+4. **Displacement across the boundary.** Waveguides that cross a boundary at 22° to 62° broke at 24 of 39 crossings, while waveguides perpendicular to the boundary broke at none of 23 (d). A field edge displaced across the boundary shifts an oblique waveguide sideways but leaves a perpendicular one continuous.
+5. **Position on the wafer.** The die at the top of the wafer has no broken crossings (0 of 6 oblique), while the lower dies break at 21 of 24. The size of the stitching error depends on where the field sits on the wafer.
+
+### Statistics
 
 ![Break positions and statistics against the fitted field grid](figures/ebpg-stitching-statistics.png)
 
-The breaks fall on a square grid with a pitch of 1000.01 ± 0.16 µm, the size of one writing field. 26 of 44 breaks lie within 15 µm of a grid line, against 6.6 % for random points on the same waveguides (b). Where a grid line crosses a waveguide, 24 of 69 crossings are broken, while lines shifted by half a pitch break at 1 of 42 crossings (c). At a broken boundary the core is missing over about 6 µm (median, IQR 4.3 to 6.9 µm) and the two halves are offset sideways by about 1 µm (median 0.95 µm) (d). The die at the top of the wafer has no broken crossings, while the lower dies break at half or more of theirs. The stitching error therefore depends on position on the wafer.
-
-The angle at which a waveguide meets the boundary decides whether it breaks. Away from the top die, waveguides that cross a boundary at 22° to 62° broke at 24 of 39 crossings, while waveguides perpendicular to the boundary broke at none of 23. This fits field edges displaced across the boundary, which shifts an oblique waveguide sideways but leaves a perpendicular one continuous. With the angle held fixed, the top die still differs from the lower dies (0 of 6 against 21 of 24 oblique crossings).
+The wafer map (a) shows the imaged areas and breaks with the fitted grid. Breaks cluster within a few µm of the grid lines (b). The broken share of crossings rises from the top die to the lower dies, and lines shifted by half a pitch almost never break (c). At a broken boundary the core is missing over about 6 µm (median, IQR 4.3 to 6.9 µm) and the two halves are offset sideways by about 1 µm (median 0.95 µm) (d).
 
 The breaks are located from 20x and 10x optical images. Sub-micrometre offsets need SEM.
 
