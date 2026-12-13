@@ -184,3 +184,7 @@ This repository is a living engineering record, not a fixed device specification
 **Evidence convention:** *Simulated* refers to model predictions; *fabricated/observed* refers to physical structures or instrument observations; *validated* is reserved for measurements with appropriate controls. Planned work is not presented as a result.
 
 Future results should be dated and linked to their supporting figures, scripts, or experiment notes where disclosure is permitted. Unpublished or sponsor-restricted designs, process details, and data remain outside this public repository.
+
+## Copyright
+
+© Jun Young Hong. All rights reserved. No license is granted to copy, modify or redistribute the text or figures in this repository. Please ask before reusing any figure.
