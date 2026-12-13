@@ -138,6 +138,12 @@ The same process opened the windows on every die of the patterned wafer. Depth w
 
 Waveguides on a second patterned wafer were cut on bends, rings and taper tips after writing and development, while straight sections looked intact. Each of 32 optical images on 6 dies was registered to the layout by matching its edges, which places every one of the 44 breaks on the die and on the wafer.
 
+### Where the images were taken
+
+![Where each optical image was taken on the wafer and on each die](figures/ebpg-stitching-coverage.png)
+
+*Top: the wafer with the footprint of every image (blue). Rows: one die each, with the numbered image footprints on the left and the images turned into the die frame on the right. Red circles mark breaks, white dashed lines the fitted field boundaries.*
+
 ### Tracing the cause
 
 ![Tracing one break from the microscope to the writing field](figures/ebpg-stitching-tracing.png)
