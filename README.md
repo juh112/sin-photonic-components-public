@@ -142,6 +142,8 @@ Waveguides on a second patterned wafer were cut on bends, rings and taper tips. 
 
 The breaks fall on a square grid with a pitch of 1000.01 ± 0.16 µm, the size of one writing field. 26 of 44 breaks lie within 15 µm of a grid line, against 6.6 % for random points on the same waveguides (b). Where a grid line crosses a waveguide, 24 of 69 crossings are broken, while lines shifted by half a pitch break at 1 of 42 crossings (c). At a broken boundary the core is missing over about 6 µm (median, IQR 4.3 to 6.9 µm) and the two halves are offset sideways by about 1 µm (median 0.95 µm) (d). The die at the top of the wafer has no broken crossings, while the lower dies break at half or more of theirs. The stitching error therefore depends on position on the wafer.
 
+The angle at which a waveguide meets the boundary decides whether it breaks. Away from the top die, waveguides that cross a boundary at 22° to 62° broke at 24 of 39 crossings, while waveguides perpendicular to the boundary broke at none of 23. This fits field edges displaced across the boundary, which shifts an oblique waveguide sideways but leaves a perpendicular one continuous. With the angle held fixed, the top die still differs from the lower dies (0 of 6 against 21 of 24 oblique crossings).
+
 The breaks are located from 20x and 10x optical images. Sub-micrometre offsets need SEM.
 
 ## What the study changes
