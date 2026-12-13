@@ -81,12 +81,12 @@
   },
   {
     "figure": "figures/ebpg-stitching-tracing.png",
-    "sha256": "86e80e619353b9334f18c6f01ac2fd360bf26120a69cbc2d2c7ea2b1258fad0a",
+    "sha256": "b313e2272305c2afc09cd364d0908a75c9c862ccb9ebbffd88bb8db75fc16a98",
     "kind": "selected author-provided research figure"
   },
   {
     "figure": "figures/ebpg-stitching-coverage.png",
-    "sha256": "745b6c21cd85c6e71eaf2d297d940fe56e2a21481e73ad663beda733c8cb208b",
+    "sha256": "8dea05f4f604176f90d121d8a691864a998618756d91d49e7ca4ce3e40e47410",
     "kind": "selected author-provided research figure"
   }
 ]

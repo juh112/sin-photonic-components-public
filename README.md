@@ -142,13 +142,13 @@ Waveguides on a second patterned wafer were cut on bends, rings and taper tips a
 
 ![Where each optical image was taken on the wafer and on each die](figures/ebpg-stitching-coverage.png)
 
-*Top: the wafer with the footprint of every image (blue). Below, one block per die: the die with every image footprint (blue) and the image shown (red), then that image turned into the die frame. Red circles mark breaks, white dashed lines the fitted field boundaries.*
+*Top: the wafer with the footprint of every image (blue). Below, one block per die: the die with its waveguides as faint lines, every image footprint (blue) and the image shown (red), then that image turned into the die frame. Red circles mark breaks, white dashed lines the fitted field boundaries.*
 
 ### Tracing the cause
 
 ![Tracing one break from the microscope to the writing field](figures/ebpg-stitching-tracing.png)
 
-*(a) One break in the microscope. (b) The layout at the same place, mapped into the same frame. (c) Breaks on separate S-bends. (d) Grid-line crossings on the lower dies by crossing angle, with 95 % intervals.*
+*(a) One break in the microscope. (b) The layout file at the same place, rendered in a layout viewer. (c) Breaks on separate S-bends. (d) Grid-line crossings on the lower dies by crossing angle, with 95 % intervals.*
 
 1. **Not the layout data.** At every break the layout is continuous (b). The layout polygons do not overlap, and the breaks do not sit on the cuts used to split the layout data.
 2. **Not random resist failure.** Resist collapse or incomplete development would scatter breaks along the waveguides. Instead, breaks on separate waveguides line up on straight lines (c). 26 of 44 breaks lie within 15 µm of such a line, against 6.6 % for random points on the same waveguides.
